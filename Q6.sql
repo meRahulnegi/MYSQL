@@ -1,0 +1,4 @@
+-- Q6. SELECT EMPLOYEE DETAIL WHOSE NAME IS "VIKAS"
+
+USE dbms;
+SELECT * FROM EmployeeDetail WHERE FirstName='Vikas';

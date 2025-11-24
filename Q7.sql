@@ -1,0 +1,4 @@
+-- Q7. GET ALL EMPLOYEE DETAIL FROM EmployeeDetail TABLE WHOSE "FirstName" START WITH LETTER 'A'
+
+USE dbms;
+SELECT * FROM EmployeeDetail WHERE FirstName LIKE 'A%'; 
